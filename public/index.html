@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Krikbuzz Live</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Lucknow Lions vs Mumbai Meteors</h1><p id="score" aria-live="polite">Loading score…</p><p id="meta"></p><p id="status" role="status">Connecting…</p></header>
+<main>
+<p id="msg" role="alert"></p>
+<form id="auth"><h2>Log in to play</h2><input name="name" placeholder="Name (sign up only)" aria-label="Name"><input name="email" type="email" required placeholder="Email" aria-label="Email"><input name="password" type="password" required minlength="6" placeholder="Password" aria-label="Password"><button value="login">Log in</button><button value="signup">Sign up</button></form>
+<section><h2 id="ptitle">Predict the next over</h2><div id="buckets"><button>0-5</button><button>6-10</button><button>11+</button></div></section>
+<section><h2>Ball by ball</h2><ol id="feed"><li id="empty">Waiting for the first ball.</li></ol></section>
+<section><h2>Ask the match</h2><form id="ask"><input name="q" required maxlength="200" placeholder="Who is the top scorer?" aria-label="Question"><button>Ask</button></form><p id="answer" aria-live="polite"></p></section>
+<section><h2>Leaderboard</h2><ol id="board"></ol></section>
+<section><h2>Fan chat</h2><ul id="chat" aria-live="polite"></ul><form id="send"><input name="text" required maxlength="200" aria-label="Message" placeholder="Say something"><button>Send</button></form></section>
+</main><script src="app.js"></script></body></html>
