@@ -17,3 +17,4 @@ One web service (build `npm install`, start `npm start`) plus hosted Postgres. S
 - No Redis scale-out, innings summary or bonus features.
 - AI commentary is skipped (plain line instead) when nobody is watching, the model is busy, or the call fails.
 - Q&A covers score, run rate, top scorer and best bowler for the current innings.
+# krikbuzz-live
